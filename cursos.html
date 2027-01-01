@@ -509,7 +509,7 @@
   <div class="max-w">
     <div class="sub-head sub-head-vivo">
       <span class="sub-dot sub-dot-vivo"></span>
-      <h3 class="sub-h3">Programados para DICIEMBRE 2026 · En vivo <span class="sub-h3-meta">(grupos en simultáneo)</span></h3>
+      <h3 class="sub-h3">Programados para ENERO 2027 · En vivo <span class="sub-h3-meta">(grupos en simultáneo)</span></h3>
       <span class="sub-badge sub-badge-vivo"><span id="count-vivo">0</span> cursos</span>
     </div>
     <p class="sub-desc">Clases en vivo por Zoom en horario noche, pensadas para profesionales en ejercicio. Grupos reducidos con horarios fijos.</p>
@@ -888,6 +888,9 @@ function urlCurso(slug) {
   // Edición EN VIVO de septiembre 2026 (curso_id nuevo, ver regla de negocio en esquema_supabase.md):
   // debe matchear ANTES que la regla genérica 'edificio', porque su slug también contiene esa substring
   // y de lo contrario quedaría enrutada por error a la página grabado de la edición de junio.
+  // Ediciones EN VIVO de enero 2027 (curso_id nuevo por edición): deben ir ANTES de las reglas genéricas.
+  if (s.includes('edificios-5-niveles-enero')) return 'curso-edificios-enero.html';
+  if (s.includes('vectorworks-enero'))         return 'curso-vectorworks-enero.html';
   if (s.includes('edificios-5-niveles-septiembre')) return 'curso-edificios-septiembre.html';
   if (s.includes('edificio'))     return 'curso-edificios.html';
   if (s.includes('vectorworks'))  return 'curso-vectorworks.html';
