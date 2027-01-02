@@ -579,21 +579,18 @@ footer a{color:var(--green);}
         <div class="precio-fila">
           <div class="precio-tipo">👔 Profesional</div>
           <div class="precio-monto">
-            <span class="precio-tachado">Bs 180</span>
-            <span class="precio-bs">Bs 150</span>
-            <span class="precio-desc-badge">-Bs 30</span>
+            <span class="precio-bs">Bs 200</span>
           </div>
         </div>
         <div class="precio-fila">
           <div class="precio-tipo precio-tipo-est">🎓 Estudiante</div>
           <div class="precio-monto">
-            <span class="precio-bs estudiante">Bs 100</span>
+            <span class="precio-bs estudiante">Bs 150</span>
           </div>
         </div>
       </div>
 
-      <p class="precio-nota">Tarifa estudiantil con carnet vigente · Pago único · Curso 100% virtual por Zoom<br>
-      Después del 12 de enero el precio profesional sube a Bs 180</p>
+      <p class="precio-nota">Tarifa estudiantil con carnet vigente · Pago único · Curso 100% virtual por Zoom</p>
       </div><!-- /precios-bolivia -->
 
       <div id="precios-internacional" style="display:none;">
@@ -677,7 +674,7 @@ actualizarCountdown();
 setInterval(actualizarCountdown, 1000);
 
 /* ── PROMO ANTICIPADA ── */
-const PROMO_FECHA_LIMITE = new Date('2027-01-12T23:59:59-04:00');
+const PROMO_FECHA_LIMITE = new Date('2027-01-01T00:00:00-04:00'); // sin promo (precios fijos desde 02-ene-2027)
 
 function aplicarPromoAnticipada(){
   const ahora = new Date();
